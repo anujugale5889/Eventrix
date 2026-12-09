@@ -5,7 +5,7 @@
  <img width="1844" height="768" alt="image" src="https://github.com/user-attachments/assets/6df4111f-2bcc-424b-b894-4fe83d2965ea" />
  <br>
  
- <img src="public/icon.svg" alt="EVENTRIX Logo" width="104" />
+
 
 
 <h1>EVENTRIX</h1>
